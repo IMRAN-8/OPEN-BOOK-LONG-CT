@@ -426,3 +426,17 @@ public class ProductController {
 ```
 
 The GET method returns `200 OK` when the product is found and `404 Not Found` when it is not. The DELETE method returns `204 No Content` after deleting an existing product. It returns `404 Not Found` if that product ID does not exist.
+---
+
+## Student Information
+
+| Field | Details |
+|---|---|
+| **Name** | Md. Imran Hosen |
+| **Student ID** | IT-24060 |
+| **University** | Mawlana Bhashani Science and Technology University (MBSTU) |
+| **Department** | Information and Communication Technology (ICT) |
+| **Course Title** | Software Engineering Project Management |
+| **Course Code** | ICT_3107 |
+| **Topic** | Software Design |
+
