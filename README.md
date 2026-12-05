@@ -438,5 +438,4 @@ The GET method returns `200 OK` when the product is found and `404 Not Found` wh
 | **Department** | Information and Communication Technology (ICT) |
 | **Course Title** | Software Engineering Project Management |
 | **Course Code** | ICT_3107 |
-| **Topic** | Software Design |
 
